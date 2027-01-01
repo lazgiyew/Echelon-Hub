@@ -39,6 +39,15 @@ local GAMES = {
         name = "Violence District",
         url = "https://raw.githubusercontent.com/lazgiyew/Echelon-Hub/refs/heads/main/game/Violence%20district.lua"
     },
+
+        {
+        ids = {
+            110570058234582,
+            78699621133325,
+        },
+        name = "Meet People Across The World 🔊",
+        url = "https://raw.githubusercontent.com/lazgiyew/Echelon-Hub/refs/heads/main/game/meet%20people.lua"
+    },
     
 }
 
