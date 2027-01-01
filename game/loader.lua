@@ -33,6 +33,13 @@ local GAMES = {
         name = "GloryBound",
         url = "https://raw.githubusercontent.com/lazgiyew/Echelon-Hub/refs/heads/main/game/Glorybound.lua"
     },
+
+            {
+        id = 93978595733734,
+        name = "Violence District",
+        url = "https://raw.githubusercontent.com/lazgiyew/Echelon-Hub/refs/heads/main/game/Violence%20district.lua"
+    },
+    
 }
 
 local function findGame()
