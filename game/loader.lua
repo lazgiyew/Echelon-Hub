@@ -27,7 +27,12 @@ local GAMES = {
         },
         name = "A Dusty Trip",
         url = "https://raw.githubusercontent.com/lazgiyew/Echelon-Hub/refs/heads/main/game/a%20dusty%20trip.lua"
-    }
+    },
+        {
+        id = 137629355240872,
+        name = "GloryBound",
+        url = "https://raw.githubusercontent.com/lazgiyew/Echelon-Hub/refs/heads/main/game/Glorybound.lua"
+    },
 }
 
 local function findGame()
